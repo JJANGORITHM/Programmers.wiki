@@ -19,5 +19,5 @@ Welcome to the Programmers wiki!
 * 장수아
 * 강동연
 
-**목적**
+**목표**
 * 코테 뚫기 !!
